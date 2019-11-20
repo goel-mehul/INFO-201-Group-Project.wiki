@@ -77,17 +77,17 @@ Number Of Homeless People, By Shelter Status
 https://ourworldindata.org/grapher/number-of-homeless-people-by-shelter-status
 
 **Appendix 1 :**
-* Variable name: Measures
+* Variable name: **Measures**
 * Description: measure of type of homelessness
 * Data type: categorical
 * Measurement type: Chronically, homeless, sheltered, unsheltered, and total
 
-* Variable name: Year
+* Variable name: **Year**
 * Description: year that the observation is from
 * Data type: numerical
 * Measurement type: 2007-2015
 
-* Variable name: State
+* Variable name: **State**
 * Description: state that the observation is from
 * Data type: numerical
 * Measurement: State code
