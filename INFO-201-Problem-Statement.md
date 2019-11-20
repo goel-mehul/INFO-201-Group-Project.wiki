@@ -19,25 +19,29 @@ Autumn 2019
 
 **What is the problem?** The problem is that homelessness is increasing exponentially due to unemployment, lack of low-income housing, substance abuse problems, healthcare, etc. The effects of homelessness are devastating in that many homeless people are without basic necessities, including food security, and lack the resources to achieve upward mobility (i.e. higher education, employment opportunities).
 
-**What does it matter?** It matters because this problem is causing homeless people to have physical and mental health problems, children are suffering from hunger and malnutrition, and homeless people are an easy target for criminals to exploit. This matters because homelessness is usually caused by unexpected life events or unemployment and there aren't many or any resources to help people rebuild their lives after facing such tragedies.
+**Why does it matter?** It matters because this problem is causing homeless people to have physical and mental health problems, children are suffering from hunger and malnutrition, as well as the fact that many homeless people are an easy target for criminals to exploit. This matters because homelessness is usually caused by unexpected life events or unemployment and there aren't many or any resources to help people rebuild their lives after facing such tragedies.
 
 **How it will be addressed?** Our goal in addressing this problem is to find the most problematic areas (highest rates of homelessness) we see in the US and analyze why these areas potentially have the highest homeless rates. After analyzing this data, we hope to address and alleviate the problem by providing this data to organizations that seek to help the homeless so they can make the largest impact possible. In addition, we could use this data to provide resources to homeless populations so that they could have access to amenities to help themselves (for example: employment opportunities, food banks, shelters).
 
 **Research Questions :**
-* RQ #1 Why do we see higher rates of homelessness in certain areas and cities and what could potentially be perpetuating these high rates?
+* RQ #1 Why do we see higher rates of homelessness in certain states and cities and what could potentially be perpetuating these high rates?
 
 * RQ #2 What are the different causes of homelessness and how can our solutions address these causes? Are there already existing solutions in place/ how can we maximize these efforts?
 
-**Possible data sets :**
+**Data sets :**
 * The first data set that we will be using is from Kaggle. https://www.kaggle.com/adamschroeder/homelessness.
 It comprises of 6 columns and 86.5K rows of data presented from 1st Jan 2007 to 31st Dec 2015. The data set presents the type of homelessness that is present in different counties in the United States. We would possibly analyze this data set to find which counties have a higher number of homeless people and what kind of homelessness occurs there. Through this dataset, we would also be able to find what different types of homelessness are and what can be potential factors that contribute to its existence.
 
 * The second data set that we will be using is from data.gov https://catalog.data.gov/dataset/family-and-support-services-delegate-agencies
-It comprises of 23 columns and 1354 rows of data. The data correspond to a list of the delegate agencies with which the Department of Family and Support Services has contracted to provide services to residents of Chicago. By analyzing this data we can find the measures that each of these different agencies has taken to reduce homelessness and how in counties surrounding them whether we have less homelessness when compared to other places.
+It comprises of 23 columns and 1354 rows of data. The data correspond to a list of the delegate agencies with which the Department of Family and Support Services has contracted to provide services to residents of Chicago. By analyzing this data we can find the measures that each of these different agencies has taken to reduce homelessness and then compare the rate of homelessness to surrounding areas.
 
-We would combine both our data sets to see if we can find a relation between the number of homeless people at a particular location with respect to the number of agencies present at that given location.
 
 **Information Visualizations :**
+
+* Specifically related to our data set about different types of homelessness across 2007-2015, we decided to do one visualization showing the rate of homelessness across 2007-2015. We made the visualization interactive in that
+the user will be able to select their year of interest and see a count for each type of homelessness (chronically, homeless, sheltered, unsheltered, and total. With our second interactive visualization, we made a drop down menu where the user can select what type of homelessness they are interested in and get a count per state.
+
+Proposal visualizations (not in our shiny app):
 * ![Number of homeless people graph](https://ourworldindata.org/exports/number-of-homeless-people-by-shelter-status_v1_850x600.svg)
 This visualization represents a downward trend within a nine-year period. The parts shaded in red represents those who were unsheltered and homeless which refers to people who sleep on the streets, in their car, private/public property, e.t.c The parts shaded in orange represents sheltered homelessness which refers to anybody staying in emergency shelters, transitional housing programs, or safe havens.
 
@@ -45,6 +49,12 @@ This visualization represents a downward trend within a nine-year period. The pa
 * ![Number of homeless people by state picture](https://www.thoughtspot.com/sites/default/files/Homelessness1.png)
 This visualization shows a state by state look on homelessness. This helps you take a look and see which states suffered the most homelessness. You could also link similarities in states with the most homelessness compared to other states to find the root cause of this issue. For example in this chart you can see that California, New York, Washington, and Texas are the top states with the most homelessness.
 
+**Technical description of shiny app :**
+We loaded our data using a .csv file. In addition, the major libraries we used included dplyr, shiny, and leaflet 
+and organized our code using code files. Using statistical analysis, we will be answering questions related to trends we see throughout the past few years, the prominence of certain types of homelessness and how it affects particular U.S. states.
+
+**Conclusion :**
+To summarize our strengths of our project, we would say that the overall concept of our project was very useful and worthwhile, given the prevalence of the issue of homelessness and how it impacts many people. In addition, we hope that this project will help bring awareness to this issue and hopefully contribute to creating solutions for this problem. The weakness of our project would be that there was not as much time dedication to make it very high-functioning, given that we had to overcome many obstacles within our group (meeting time, having a teammate drop the class, etc). We learned through this project how wide spread homelessness is across our globe and even in societies nearest us. Through this work, we hope in the future to pursue more accommodating solutions and resources for the homeless population.
 
 **Team Coordination :**
 Our weekly meeting times will vary week to week depending on everyone’s changing schedule, but for right now, Friday seems to be the most ideal time for everyone to meet.   
@@ -52,9 +62,6 @@ Destiny’s individual goal for the project is to delve deeper into the problem 
  Salma’s individual goal is to find the trends in homeless in the U.S and what the leading cause is from state to state.                   
  Mehul’s individual goal is to understand the trends that take place in homelessness and create ideas for solutions that can reduce homelessness.   
  Our current form of communication is a group text that we will use to get in contact, which is also the way we can give each other feedback and address challenges that may arise, in addition to in-person verbal communication.
-
-**Questions for Teaching Team :**
-NA
 
 **References :**
 
@@ -68,3 +75,25 @@ Total homeless count by state https://www.thoughtspot.com/sites/default/files/Ho
 
 Number Of Homeless People, By Shelter Status
 https://ourworldindata.org/grapher/number-of-homeless-people-by-shelter-status
+
+**Appendix 1 :**
+Variable name: Measures
+Description: measure of type of homelessness
+Data type: categorical
+Measurement type: Chronically, homeless, sheltered, unsheltered, and total
+
+Variable name: Year
+Description: year that the observation is from
+Data type: numerical
+Measurement type: 2007-2015
+
+Variable name: State
+Description: state that the observation is from
+Data type: numerical
+Measurement: State code
+
+**Appendix 2: Reflections**
+Destiny- I learned a lot through this project about homelessness. It was very eye-opening to see just how many people are affected by this problem and the different types of homelessness that occurs across the nation. It was both satisfying and frustrating doing this project in that the end goal was worth it, but trying to collaborate and figure out how to make the shiny app were frustrating. In the future, I would commit more time to this project, however, it was hard to do while balancing other classes and things in my life. This project made me realize my identity as more of a thinker in that I analyzed and thought about how this project would be implemented.
+
+**Appendix 3 :**
+We used the envisioning cards mainly when analyzing the overall problem and who is involved in the problem. For example, the direct and indirect stakeholders. The envisioning cards also helped us decide how we wanted to go forth with our shiny app and what elements to include to make it informational and user friendly.
