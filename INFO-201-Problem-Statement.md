@@ -64,15 +64,13 @@ We cleaned our data to form two new data sets that were used to create visualiza
 
 **Information Visualizations :**
 
-* Specifically related to our data set about different types of homelessness across 2007-2015, we decided to do one visualization showing the rate of homelessness across 2007-2015. We made the visualization interactive in that
-the user will be able to select their year of interest and see a count for each type of homelessness (chronically, homeless, sheltered, unsheltered, and total. With our second interactive visualization, we made a drop down menu where the user can select what type of homelessness they are interested in and get a count per state.
+* Specifically related to our data set about different types of homelessness across 2007-2016, we decided to do one visualization showing the total number of homeless individuals per state. We made the visualization interactive in that the user will be able to select their interest by type of homelessness (chronically, homeless, sheltered, unsheltered, and total) and see a count for each by state. With our second interactive visualization, we made a drop down menu where the user can select what type of homelessness they are interested in and get a count per state.
 
 * ![Total Homelessness in different States picture](https://github.com/goel-mehul/INFO-201-Group-Project/blob/master/Images/visualization_created_1.png)
-This visualization represents a downward trend within a nine-year period. The parts shaded in red represents those who were unsheltered and homeless which refers to people who sleep on the streets, in their car, private/public property, e.t.c The parts shaded in orange represents sheltered homelessness which refers to anybody staying in emergency shelters, transitional housing programs, or safe havens.
 
 
 * ![Number of homeless people by state picture](https://github.com/goel-mehul/INFO-201-Group-Project/blob/master/Images/visualization_created_2.png)
-This visualization shows a state by state look on homelessness. This helps you take a look and see which states suffered the most homelessness. You could also link similarities in states with the most homelessness compared to other states to find the root cause of this issue. For example in this chart you can see that California, New York, Washington, and Texas are the top states with the most homelessness.
+
 
 **Technical description of shiny app :**
 We loaded our data using a .csv file. In addition, the major libraries we used included dplyr, shiny, and leaflet 
