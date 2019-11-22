@@ -103,6 +103,33 @@ Number Of Homeless People, By Shelter Status
 https://ourworldindata.org/grapher/number-of-homeless-people-by-shelter-status
 
 **Appendix 1 :**
+
+Data Set 1
+
+| Variable Name                           | Description                                                | Data Type |
+|-----------------------------------------|------------------------------------------------------------|-----------|
+| Reference                               | Referencenumber                                            | Double    |
+| State                                   | Name of State                                              | String    |
+| Homeless_Individuals                    | Number of homeless individuals                             | Double    |
+| Homeless_People_in_Families             | Number of homeless people in families                      | Double    |
+| Homeless_Vetrans                        | Number of homeless veterans                                | Double    |
+| Total_Homeless                          | Total number of homeless people                            | Double    |
+| Sheltered_Homeless_Individuals          | Number of homeless individuals that  are sheltered         | Double    |
+| Sheltered_Homeless_People_in_Families   | Number of homeless people in families  that are sheltered  | Double    |
+| Sheltered_Homeless_Veterans             | Number of homless veterans that are  sheltered             | Double    |
+| Total_Sheltered_Homeless                | Total number of homeless people that  are sheltered        | Double    |
+| Unsheltered_Homeless_Individuals        | Number of homeless individuals that  are unsheltered       | Double    |
+| Unsheltered_Homeless_People_in_Families | Number of homeless people in families that are unsheltered | Double    |
+| Unsheltered_Homeless_Veterans           | Number of homeless veterans that are unsheltered           | Double    |
+| Total_Unsheltered_Homeless              | Total number of homeless people that are unsheltered       | Double    |
+
+Data Set 2
+
+| Variable Name   | Description                                   | Data Type |
+|-----------------|-----------------------------------------------|-----------|
+| Year            | Year                                          | Double    |
+| Number_homeless | Number of homeless people present in one year | Double    |
+
 * Variable name: **Measures**
 * Description: measure of type of homelessness
 * Data type: categorical
