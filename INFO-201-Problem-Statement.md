@@ -130,23 +130,11 @@ Data Set 2
 | Year            | Year                                          | Double    |
 | Number_homeless | Number of homeless people present in one year | Double    |
 
-* Variable name: **Measures**
-* Description: measure of type of homelessness
-* Data type: categorical
-* Measurement type: Chronically, homeless, sheltered, unsheltered, and total
-
-* Variable name: **Year**
-* Description: year that the observation is from
-* Data type: numerical
-* Measurement type: 2007-2015
-
-* Variable name: **State**
-* Description: state that the observation is from
-* Data type: numerical
-* Measurement: State code
 
 **Appendix 2: Reflections**
 Destiny- I learned a lot through this project about homelessness. It was very eye-opening to see just how many people are affected by this problem and the different types of homelessness that occurs across the nation. It was both satisfying and frustrating doing this project in that the end goal was worth it, but trying to collaborate and figure out how to make the shiny app were frustrating. In the future, I would commit more time to this project, however, it was hard to do while balancing other classes and things in my life. This project made me realize my identity as more of a thinker in that I analyzed and thought about how this project would be implemented.
+
+Mehul- 
 
 **Appendix 3 :**
 We used the envisioning cards mainly when analyzing the overall problem and who is involved in the problem. For example, the direct and indirect stakeholders. The envisioning cards also helped us decide how we wanted to go forth with our shiny app and what elements to include to make it informational and user friendly.
