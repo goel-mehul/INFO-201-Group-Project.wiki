@@ -67,7 +67,6 @@ We cleaned our data to form two new data sets that were used to create visualiza
 * Specifically related to our data set about different types of homelessness across 2007-2015, we decided to do one visualization showing the rate of homelessness across 2007-2015. We made the visualization interactive in that
 the user will be able to select their year of interest and see a count for each type of homelessness (chronically, homeless, sheltered, unsheltered, and total. With our second interactive visualization, we made a drop down menu where the user can select what type of homelessness they are interested in and get a count per state.
 
-Proposal visualizations (not in our shiny app):
 * ![Total Homelessness in different States picture](https://github.com/goel-mehul/INFO-201-Group-Project/blob/master/Images/visualization_created_1.png)
 This visualization represents a downward trend within a nine-year period. The parts shaded in red represents those who were unsheltered and homeless which refers to people who sleep on the streets, in their car, private/public property, e.t.c The parts shaded in orange represents sheltered homelessness which refers to anybody staying in emergency shelters, transitional housing programs, or safe havens.
 
