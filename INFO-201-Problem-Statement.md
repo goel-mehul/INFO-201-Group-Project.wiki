@@ -64,7 +64,7 @@ We cleaned our data to form two new data sets that were used to create visualiza
 
 **Information Visualizations :**
 
-* Specifically related to our data set about different types of homelessness across 2007-2016, we decided to do one visualization showing the total number of homeless individuals per state. We made the visualization interactive in that the user will be able to select (using a drop-down menu)) their interest by type of homelessness (chronically, homeless, sheltered, unsheltered, total, etc) and see a count for each by state. With our second visualization, we made a visualization depicting the total number of homeless people by year (2008-2016).
+* Specifically related to our data set about different types of homelessness across 2007-2016, we decided to do one visualization showing the total number of homeless individuals per state. We made the visualization interactive in that the user will be able to select (using a drop-down menu) their interest by type of homelessness (chronically, homeless, sheltered, unsheltered, total, etc) and see a count for each by state. With our second visualization, we made a visualization depicting the total number of homeless people by year (2008-2016).
 
 * ![Total Homelessness in different States picture](https://github.com/goel-mehul/INFO-201-Group-Project/blob/master/Images/visualization_created_1.png)
 
