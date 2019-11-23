@@ -64,17 +64,18 @@ We cleaned our data to form two new data sets that were used to create visualiza
 
 **Information Visualizations :**
 
-* Specifically related to our data set about different types of homelessness across 2007-2016, we decided to do one visualization showing the total number of homeless individuals per state. We made the visualization interactive in that the user will be able to select (using a drop-down menu) their interest by type of homelessness (chronically, homeless, sheltered, unsheltered, total, etc) and see a count for each by state. With our second visualization, we made a visualization depicting the total number of homeless people by year (2008-2016).
+* Specifically related to our data set about different types of homelessness across 2007-2016, we decided to do one visualization showing the total number of homeless individuals per state. We made the visualization interactive in that the user will be able to select (using a drop-down menu) their interest by type of homelessness (chronically, homeless, sheltered, unsheltered, total, etc) and see a count for each by state. This visualization can help us understand more about our research question 1 and think of reasons why some states like California, have a higher number of homeless people in comparison to other states. 
 
 * ![Total Homelessness in different States picture](https://github.com/goel-mehul/INFO-201-Group-Project/blob/master/Images/visualization_created_1.png)
 
+* With our second visualization, we made a visualization depicting the total number of homeless people by year (2008-2016). Through our second visualization, we want people to see how much homelessness has gone up over the years and bring awareness to this cause. Through the graph, we can motivate people and agencies, to look for viable solutions in solving the problem of increasing homelessness in the USA. 
 
 * ![Number of homeless people by state picture](https://github.com/goel-mehul/INFO-201-Group-Project/blob/master/Images/visualization_created_2.png)
 
 
 **Technical description of shiny app :**
-We loaded our data using a .csv file. In addition, the major libraries we used included dplyr, shiny, and leaflet 
-and organized our code using code files. Using statistical analysis, we will be answering questions related to trends we see throughout the past few years, the prominence of certain types of homelessness and how it affects particular U.S. states.
+We loaded our data using a .csv file. In addition, the major libraries we used included dplyr, shiny, and plotpy 
+and organized our code using code files. Using statistical analysis, we will be answering questions related to trends we see throughout the past few years, the prominence of certain types of homelessness and how it affects particular U.S. states. In our app, we created 5 different pages for a person to go through. We will further improve our UI/UX design.
 
 **Conclusion :**
 To summarize our strengths of our project, we would say that the overall concept of our project was very useful and worthwhile, given the prevalence of the issue of homelessness and how it impacts many people. In addition, we hope that this project will help bring awareness to this issue and hopefully contribute to creating solutions for this problem. The weakness of our project would be that there was not as much time dedication to make it very high-functioning, given that we had to overcome many obstacles within our group (meeting time, having a teammate drop the class, etc). We learned through this project how wide spread homelessness is across our globe and even in societies nearest us. Through this work, we hope in the future to pursue more accommodating solutions and resources for the homeless population.
