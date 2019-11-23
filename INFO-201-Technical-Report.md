@@ -1,4 +1,4 @@
-# Project Proposal / Technical Report
+# Technical Report
 
 ### How to reduce the exponential growth of Homelessness in the USA
 
