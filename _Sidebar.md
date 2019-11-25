@@ -1,5 +1,0 @@
-Home
-
-Data Sets
-
-Visualizations
