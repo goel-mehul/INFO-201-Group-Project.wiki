@@ -1,0 +1,6 @@
+**Technical description of shiny app :**
+We loaded our data using a .csv file. In addition, the major libraries we used included dplyr, shiny, and plotpy 
+and organized our code using code files. Using statistical analysis, we will be answering questions related to trends we see throughout the past few years, the prominence of certain types of homelessness and how it affects particular U.S. states. In our app, we created 5 different pages for a person to go through. We will further improve our UI/UX design.
+
+**Conclusion :**
+To summarize our strengths of our project, we would say that the overall concept of our project was very useful and worthwhile, given the prevalence of the issue of homelessness and how it impacts many people. In addition, we hope that this project will help bring awareness to this issue and hopefully contribute to creating solutions for this problem. The weakness of our project would be that there was not as much time dedication to make it very high-functioning, given that we had to overcome many obstacles within our group (meeting time, having a teammate drop the class, etc). We learned through this project how wide spread homelessness is across our globe and even in societies nearest us. Through this work, we hope in the future to pursue more accommodating solutions and resources for the homeless population.
