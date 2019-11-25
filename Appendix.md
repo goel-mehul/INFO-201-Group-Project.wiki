@@ -4,7 +4,7 @@ Data Set 1
 
 | Variable Name                           | Description                                                | Data Type |
 |-----------------------------------------|------------------------------------------------------------|-----------|
-| Reference                               | Referencenumber                                            | Double    |
+| Reference                               | Reference number                                            | Double    |
 | State                                   | Name of State                                              | String    |
 | Homeless_Individuals                    | Number of homeless individuals                             | Double    |
 | Homeless_People_in_Families             | Number of homeless people in families                      | Double    |
