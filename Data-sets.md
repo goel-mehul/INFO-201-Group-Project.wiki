@@ -24,7 +24,7 @@ We had to reduce this data and create sub-datasets.
 * **Who has been included and who has been excluded**
 The original data set includes all homeless people accounted between 1st Jan 2007 and 31st Dec 2016.
 
-* **Strengths and Weeknesses**
+* **Strengths and Weaknesses**
 The strengths of our data set were that it is easily available for many people to see and form insights. The data set has variables that allow people to easily understand and search for a respective place, day or type. One weakness of the data set is that it has 86.5K rows, which is a lot and sometimes makes understanding a bit hard. That is why data cleaning was required in this data.
 
 * **How was data cleaned**
